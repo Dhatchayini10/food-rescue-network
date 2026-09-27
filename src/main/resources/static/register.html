@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register - Food Rescue Network</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Food Rescue Network</h1>
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+
+      <label for="role">Role</label>
+      <select id="role" required>
+        <option value="DONOR">Donor</option>
+        <option value="NGO">NGO</option>
+        <option value="VOLUNTEER">Volunteer</option>
+      </select>
+
+      <label for="phone">Phone</label>
+      <input type="text" id="phone">
+
+      <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+  <script src="js/register.js"></script>
+</body>
+</html>

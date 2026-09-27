@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NGO Dashboard - Food Rescue Network</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="navbar-inner">
+
+        <div class="brand">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2C9 2 6 5 6 9c0 5 6 13 6 13s6-8 6-13c0-4-3-7-6-7z"
+                      fill="#52b788"/>
+                <circle cx="12" cy="9" r="3" fill="#1b4332"/>
+            </svg>
+            Food Rescue Network
+        </div>
+
+        <div class="navbar-user">
+            <span id="navUserName"></span>
+            <span class="role-badge">NGO</span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+    </div>
+</nav>
+
+
+<div class="hero">
+
+    <img
+        src="images/food-collage.jpg"
+        class="hero-food-image"
+        alt="Delicious food">
+
+
+    <div class="hero-inner">
+
+        <div>
+            <h1>
+                Welcome <span id="userName"></span>
+            </h1>
+
+            <p>
+                Help connect surplus food with people who need it.
+            </p>
+
+            <p id="verifiedNote"></p>
+        </div>
+
+    </div>
+
+    <div class="stat-row">
+
+        <div class="stat-pill">
+            <span class="stat-number" id="statAvailable">0</span>
+            <span class="stat-label">Available</span>
+        </div>
+
+        <div class="stat-pill">
+            <span class="stat-number" id="statClaimed">0</span>
+            <span class="stat-label">Claimed</span>
+        </div>
+
+        <div class="stat-pill">
+            <span class="stat-number" id="statDelivered">0</span>
+            <span class="stat-label">Delivered</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="dashboard-container">
+
+    <!-- Available Donations -->
+
+    <section class="panel">
+
+        <div class="panel-header">
+            <h2>Available Donations</h2>
+        </div>
+
+        <div id="availableList">
+            Loading...
+        </div>
+
+    </section>
+
+
+    <!-- Your Deliveries -->
+
+    <section class="panel">
+
+        <div class="panel-header">
+            <h2>Your Deliveries</h2>
+        </div>
+
+        <div id="deliveriesList">
+            Loading...
+        </div>
+
+    </section>
+
+</div>
+
+
+<footer>
+    Food Rescue Network — connecting surplus food with the people who need it.
+</footer>
+
+
+<script src="js/ngo-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Volunteer Dashboard - Food Rescue Network</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+
+            <div class="brand">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <path
+                        d="M12 2C9 2 6 5 6 9c0 5 6 13 6 13s6-8 6-13c0-4-3-7-6-7z"
+                        fill="#52b788"/>
+                    <circle cx="12" cy="9" r="3" fill="#1b4332"/>
+                </svg>
+
+                Food Rescue Network
+            </div>
+
+            <div class="navbar-user">
+                <span id="navUserName"></span>
+
+                <span class="role-badge">
+                    Volunteer
+                </span>
+
+                <button id="logoutBtn">
+                    Logout
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <div class="hero">
+
+        <!-- SAME FOOD IMAGE -->
+        <img
+            src="images/food-collage.jpg"
+            class="hero-food-image"
+            alt="Delicious food">
+
+        <div class="hero-inner">
+
+            <div>
+
+                <h1>
+                    Welcome, <span id="userName"></span>
+                </h1>
+
+                <p>
+                    Thanks for helping deliveries reach their destination.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="stat-row">
+
+            <div class="stat-pill">
+                <span
+                    class="stat-number"
+                    id="statAssigned">
+                    0
+                </span>
+
+                <span class="stat-label">
+                    Assigned
+                </span>
+            </div>
+
+
+            <div class="stat-pill">
+                <span
+                    class="stat-number"
+                    id="statTransit">
+                    0
+                </span>
+
+                <span class="stat-label">
+                    In Transit
+                </span>
+            </div>
+
+
+            <div class="stat-pill">
+                <span
+                    class="stat-number"
+                    id="statDelivered">
+                    0
+                </span>
+
+                <span class="stat-label">
+                    Delivered
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DASHBOARD -->
+    <div class="dashboard-container">
+
+
+        <!-- AVAILABILITY -->
+        <section class="panel">
+
+            <h2>
+                Your Availability
+            </h2>
+
+            <p>
+                Current status:
+                <strong id="currentStatus">
+                    Loading...
+                </strong>
+            </p>
+
+
+            <div class="availability-buttons">
+
+                <button data-status="AVAILABLE">
+                    Available
+                </button>
+
+                <button data-status="BUSY">
+                    Busy
+                </button>
+
+                <button data-status="OFFLINE">
+                    Offline
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- DELIVERIES -->
+        <section class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+                    Your Assigned Deliveries
+                </h2>
+
+            </div>
+
+            <div id="deliveriesList">
+                Loading...
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+        Food Rescue Network — connecting surplus food with the people who need it.
+    </footer>
+
+
+    <script src="js/volunteer-dashboard.js"></script>
+
+</body>
+</html>

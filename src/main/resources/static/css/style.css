@@ -1,0 +1,517 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #faf6f0;
+    color: #22333b;
+    margin: 0;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    font-family: 'Fraunces', serif;
+}
+
+/* ---------- Login / Register pages ---------- */
+.form-container {
+    background: white;
+    max-width: 400px;
+    margin: 4rem auto;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(27, 67, 50, 0.08);
+}
+
+.form-container h1 {
+    font-size: 1.8rem;
+    color: #1b4332;
+    text-align: center;
+    margin-bottom: 0.25rem;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #6b7b76;
+    font-weight: 400;
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #45524e;
+}
+
+input, select {
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #d8d2c7;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #52b788;
+    outline-offset: 1px;
+}
+
+button {
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    background-color: #1b4332;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+button:hover {
+    background-color: #143528;
+}
+
+#message {
+    text-align: center;
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+.error { color: #c1440e; }
+.success { color: #2d6a4f; }
+
+.form-container p {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #6b7b76;
+}
+
+.form-container a {
+    color: #2d6a4f;
+    font-weight: 500;
+}
+
+/* ---------- Dashboard hero ---------- */
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1b4332, #2d6a4f);
+    color: white;
+    padding: 3rem 1.5rem 2.5rem;
+}
+
+.hero-illustration {
+    position: absolute;
+    top: -30px;
+    right: -20px;
+    width: 180px;
+    height: 180px;
+    z-index: 0;
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    margin: 0 0 0.25rem;
+}
+
+.hero p {
+    margin: 0;
+    color: #cfe8dc;
+    font-size: 1rem;
+}
+
+.hero button {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 0.55rem 1.1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.hero button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Dashboard body ---------- */
+.dashboard-container {
+    max-width: 900px;
+    margin: -1.5rem auto 3rem;
+    padding: 0 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 720px) {
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.panel {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(27, 67, 50, 0.08);
+    padding: 1.75rem;
+}
+
+.panel h2 {
+    font-size: 1.3rem;
+    color: #1b4332;
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    border-left: 4px solid #e76f51;
+    padding-left: 0.75rem;
+}
+
+.donation-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee2d3;
+}
+
+.donation-item:last-child {
+    border-bottom: none;
+}
+
+.donation-item strong {
+    font-size: 1.05rem;
+}
+
+.status-available { color: #2d6a4f; font-weight: 600; }
+.status-claimed { color: #e76f51; font-weight: 600; }
+.status-picked_up { color: #3a5a80; font-weight: 600; }
+.status-expired { color: #999; font-weight: 600; }
+/* ---------- Navbar ---------- */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #eee2d3;
+}
+
+.navbar-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.15rem;
+    color: #1b4332;
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+}
+
+.role-badge {
+    background: #e9f5ee;
+    color: #2d6a4f;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.navbar-user button {
+    margin: 0;
+    padding: 0.4rem 0.9rem;
+    background: #faf6f0;
+    color: #c1440e;
+    border: 1px solid #eee2d3;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+/* ---------- Hero + stats ---------- */
+.hero {
+    padding-bottom: 4.5rem;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+}
+
+.stat-row {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 1.75rem auto 0;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.stat-pill {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 10px;
+    padding: 0.9rem 1.3rem;
+    flex: 1;
+    min-width: 140px;
+}
+
+.stat-number {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #cfe8dc;
+}
+
+/* ---------- Form refinements ---------- */
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.input-row > div {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- Panel header + filter tabs ---------- */
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.panel-header h2 {
+    margin-bottom: 0;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.tab {
+    margin: 0;
+    padding: 0.35rem 0.8rem;
+    background: #faf6f0;
+    color: #45524e;
+    border: 1px solid #eee2d3;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #1b4332;
+    color: white;
+    border-color: #1b4332;
+}
+
+/* ---------- Donation list items ---------- */
+.donation-item {
+    border-left: 3px solid transparent;
+    padding: 0.9rem 0.9rem 0.9rem 1rem;
+    margin-bottom: 0.6rem;
+    background: #fdfbf7;
+    border-radius: 0 6px 6px 0;
+}
+
+.status-border-available { border-left-color: #2d6a4f; }
+.status-border-claimed { border-left-color: #e76f51; }
+.status-border-picked_up { border-left-color: #3a5a80; }
+.status-border-expired { border-left-color: #999; }
+
+.donation-item-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.3rem;
+}
+
+.status-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+}
+
+.status-tag.status-available { background: #e9f5ee; color: #2d6a4f; }
+.status-tag.status-claimed { background: #fdece6; color: #e76f51; }
+.status-tag.status-picked_up { background: #e8eef5; color: #3a5a80; }
+.status-tag.status-expired { background: #f0f0f0; color: #888; }
+
+.donation-item-details {
+    font-size: 0.85rem;
+    color: #6b7b76;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    color: #a39c8f;
+}
+
+.empty-state p {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #a39c8f;
+    font-size: 0.85rem;
+}
+.hero-food-image {
+    position: absolute;
+    right: 40px;
+    top: 35px;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.assign-row {
+    margin-top: 0.6rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.assign-row select {
+    flex: 1;
+    padding: 0.4rem;
+}
+
+.assign-row button {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+} 
+/* NGO Dashboard */
+
+#verifiedNote {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.claim-btn {
+    margin-top: 0.8rem;
+    padding: 0.6rem 1rem;
+}
+
+.assign-row {
+    margin-top: 0.8rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.assign-row select {
+    flex: 1;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.assign-row button {
+    margin-top: 0;
+    padding: 0.6rem 1rem;
+}
+
+.status-assigned {
+    color: #f9a825;
+    font-weight: bold;
+}
+
+.status-in_transit {
+    color: #1565c0;
+    font-weight: bold;
+}
+
+.status-delivered {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.status-cancelled {
+    color: #c62828;
+    font-weight: bold;
+}
+.availability-buttons {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.availability-buttons button {
+    margin: 0;
+    flex: 1;
+}
+.hero-food-image {
+    position: absolute;
+    right: 40px;
+    top: 35px;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.availability-buttons {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.availability-buttons button {
+    margin: 0;
+    flex: 1;
+}
+.dashboard-container.single-column {
+    grid-template-columns: 1fr;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donor Dashboard - Food Rescue Network</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <div class="brand">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2C9 2 6 5 6 9c0 5 6 13 6 13s6-8 6-13c0-4-3-7-6-7z" fill="#52b788"/>
+                    <circle cx="12" cy="9" r="3" fill="#1b4332"/>
+                </svg>
+                Food Rescue Network
+            </div>
+            <div class="navbar-user">
+                <span id="navUserName"></span>
+                <span class="role-badge">Donor</span>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+       <img class="hero-food-image" src="images/food-collage.jpg" alt="Delicious food">
+        <div class="hero-inner">
+            <div>
+                <h1>Welocme, <span id="userName"></span></h1>
+                <p>Every donation you list helps feed someone tonight.</p>
+            </div>
+        </div>
+        <div class="stat-row">
+            <div class="stat-pill">
+                <span class="stat-number" id="statTotal">0</span>
+                <span class="stat-label">Total donations</span>
+            </div>
+            <div class="stat-pill">
+                <span class="stat-number" id="statAvailable">0</span>
+                <span class="stat-label">Awaiting pickup</span>
+            </div>
+            <div class="stat-pill">
+                <span class="stat-number" id="statCompleted">0</span>
+                <span class="stat-label">Delivered</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-container">
+        <section class="panel">
+            <h2>Donate Food</h2>
+            <form id="donationForm">
+                <label for="foodName">Food Item</label>
+                <input type="text" id="foodName" placeholder="e.g. Vegetable biryani" required>
+
+                <div class="input-row">
+                    <div>
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" step="0.1" min="0.1" required>
+                    </div>
+                    <div>
+                        <label for="unit">Unit</label>
+                        <input type="text" id="unit" placeholder="kg, plates..." required>
+                    </div>
+                </div>
+
+                <label for="expiryTime">Best Before</label>
+                <input type="datetime-local" id="expiryTime" required>
+
+                <label for="pickupAddress">Pickup Address</label>
+                <input type="text" id="pickupAddress" placeholder="Street, area, city" required>
+
+                <button type="submit">Submit Donation</button>
+            </form>
+            <p id="formMessage"></p>
+        </section>
+
+        <section class="panel">
+            <div class="panel-header">
+                <h2>Your Donations</h2>
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="tab active" data-filter="ALL">All</button>
+                    <button class="tab" data-filter="AVAILABLE">Available</button>
+                    <button class="tab" data-filter="CLAIMED">Claimed</button>
+                    <button class="tab" data-filter="PICKED_UP">Delivered</button>
+                </div>
+            </div>
+            <div id="donationsList">Loading...</div>
+        </section>
+    </div>
+
+    <footer>
+        Food Rescue Network — connecting surplus food with the people who need it.
+    </footer>
+
+    <script src="js/donor-dashboard.js"></script>
+</body>
+</html>

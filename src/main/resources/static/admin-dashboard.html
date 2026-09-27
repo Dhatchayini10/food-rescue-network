@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Food Rescue Network</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <div class="brand">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2C9 2 6 5 6 9c0 5 6 13 6 13s6-8 6-13c0-4-3-7-6-7z" fill="#52b788"/>
+                    <circle cx="12" cy="9" r="3" fill="#1b4332"/>
+                </svg>
+                Food Rescue Network
+            </div>
+            <div class="navbar-user">
+                <span id="navUserName"></span>
+                <span class="role-badge">Admin</span>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-inner">
+            <div>
+                <h1>Welcome, <span id="userName"></span></h1>
+                <p>Oversight across the entire network.</p>
+            </div>
+        </div>
+        <div class="stat-row" id="summaryStats"></div>
+    </div>
+
+    <div class="dashboard-container single-column">
+        <section class="panel">
+            <div class="panel-header">
+                <h2 id="panelTitle">Donors</h2>
+                <div class="filter-tabs" id="adminTabs">
+                    <button class="tab active" data-tab="donors">Donors</button>
+                    <button class="tab" data-tab="ngos">NGOs</button>
+                    <button class="tab" data-tab="volunteers">Volunteers</button>
+                    <button class="tab" data-tab="donations">Donations</button>
+                    <button class="tab" data-tab="deliveries">Deliveries</button>
+                    <button class="tab" data-tab="feedback">Feedback</button>
+                </div>
+            </div>
+            <div id="tabContent">Loading...</div>
+        </section>
+    </div>
+
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>
